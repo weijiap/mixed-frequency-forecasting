@@ -1,6 +1,6 @@
 # Mixed-Frequency Forecasting
 
-Code sample from a dissertation chapter on whether **daily (high-frequency) predictors
+Code sample from a research project on whether **daily (high-frequency) predictors
 improve monthly stock-return forecasting**, evaluated on five assets (SPY, NVDA, JPM,
 XOM, LLY) against a monthly-only baseline and a Factor-MIDAS benchmark.
 
